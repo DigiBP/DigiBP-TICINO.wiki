@@ -2,7 +2,8 @@ Welcome to the DigiBP-TICINO wiki!
 
 # **Introduction**
 
-This document serves as an overview of the Digitalization of Business Processes' "Ticino" group project.  
+This document serves as an overview of the Digitalization of Business Processes' "Ticino" group project.
+![](https://assets.newatlas.com/dims4/default/8aa6fc5/2147483647/strip/true/crop/1619x1080+3+0/resize/1160x774!/quality/90/?url=https%3A%2F%2Fassets.newatlas.com%2Farchive%2Fgene-editing-cholesterol-monkeys-1.jpg)  
 
 Group Members:
 
@@ -62,5 +63,13 @@ Animal Technician - Responsible for monitoring and caring for the mice.  Takes t
 3. Informs technician if there is any problems with a mouse (abnormalities, sickness, death) (e-mail and animal facility software)
 4. Sends the mice (upon request)
 
+
+### **As Is Model**
+
+The model was desigened to reflect the current processes which occur within a transgenic facility.  The four above mentioned roles and their duties were modeled.  Much of the work are manual tasks which could not be digitalized, however there is a large amount of data collection at various points during the project.  What one notices is that there is no single central database for this information.  Instead the users must work with multiple lists to maintain an overview of the project's progress.  Communication with the customer is sporadic and inefficient.
+
+# **To Be Model**
+
+In reviewing the as is model, our priority was to consolidate the database to reduce the redundancies in the current data entry model.  We added a customer form where information could be entered into the database without the user.
 
 
