@@ -1,8 +1,7 @@
-Welcome to the DigiBP-TICINO wiki!
-
 # **Introduction**
 
-This document serves as an overview of the Digitalization of Business Processes' "Ticino" group project.
+Welcome to the DigiBP-TICINO wiki! This space contains a basic overview and documentation related to the Ticino group project for the FHNW module Digitalisation of Business Processes for AS19.
+
 ![](https://assets.newatlas.com/dims4/default/8aa6fc5/2147483647/strip/true/crop/1619x1080+3+0/resize/1160x774!/quality/90/?url=https%3A%2F%2Fassets.newatlas.com%2Farchive%2Fgene-editing-cholesterol-monkeys-1.jpg)  
 
 Group Members:
