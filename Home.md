@@ -12,7 +12,7 @@ Tatjana Uffelmann: @students.fhnw.ch
 
 Nicolas Rohr: @students.fhnw.ch
 
-## **Transgenic Facility**
+# **Transgenic Facility**
 
 Transgenic facilities are commonly found in large universities with a focus on basic biological research.  They provide technical expertise and cutting-edge know how which allows scientific researchers to obtain genetically-modified animal models, which in turn are used to further their research aims.  This means these mice may serve as models for human diseases, such as obestity, diabetes, alzheimers, etc. 
 
@@ -63,7 +63,9 @@ Animal Technician - Responsible for monitoring and caring for the mice.  Takes t
 4. Sends the mice (upon request)
 
 
-### **As Is Model**
+# **As Is Model**
+
+![As Is Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/transgenic_mice.jpeg)
 
 The model was desigened to reflect the current processes which occur within a transgenic facility.  The four above mentioned roles and their duties were modeled.  Much of the work are manual tasks which could not be digitalized, however there is a large amount of data collection at various points during the project.  What one notices is that there is no single central database for this information.  Instead the users must work with multiple lists to maintain an overview of the project's progress.  Communication with the customer is sporadic and inefficient.
 
@@ -71,4 +73,5 @@ The model was desigened to reflect the current processes which occur within a tr
 
 In reviewing the as is model, our priority was to consolidate the database to reduce the redundancies in the current data entry model.  We added a customer form where information could be entered into the database without the user.
 
+![To Be Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/transgenic_mice-tobe.jpeg)
 
