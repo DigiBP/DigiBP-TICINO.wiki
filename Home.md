@@ -67,7 +67,7 @@ Employees of these facilities generally fall into the following four roles:
 
 ![As Is Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/transgenic_mice.jpeg)
 
-The model was desigened to reflect the current processes which occur within a transgenic facility.  The four above mentioned roles and their duties were modeled.  Much of the work are manual tasks which could not be digitalized, however there is a large amount of data collection at various points during the project.  What one notices is that there is no single central database for this information.  Instead the users must work with multiple lists to maintain an overview of the project's progress.  Communication with the customer is sporadic and inefficient.
+The model was desigened to reflect the current processes which occur within a transgenic facility.  The four above mentioned roles and their duties were modeled.  Much of the work are manual tasks which could not be digitalized, however there is a large amount of data collection at various points during the project.  What one notices is that there is no single central database for this information.  Instead the users must work with multiple lists to maintain an overview of the project's progress.  Communication with the customer is sporadic and inefficient.  There is no overview of which project is at which stage - the danger thereby being that a project might be forgot or not advance as quickly as possible.  Miscommunication is a concern given the numerous roles and that the flow of information is dependent on the various lists being updated.
 
 # **To Be Model**
 
@@ -75,3 +75,12 @@ In reviewing the as is model, our priority was to consolidate the database to re
 
 ![To Be Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/transgenic_mice-tobe.jpeg)
 
+![Database To Be](https://raw.githubusercontent.com/DigiBP/DigiBP-TICINO/master/src/modelling/database.jpeg)
+
+
+# **Integration of ChatBot to answer questions**
+
+Given the overall manual nature of the transgenic process, we asked ourselves where and if we could integrate any machine learning tools to improve workflow or customer satisfaction.  Given that contact with customers currently occurs mainly though a website, face-to-face meetings, telephone conversations and e-mails, one consideration was that the employees may spend considerable time providing basic information to customers.  We believe that a chat bot intigrated into the website might provide an easy and early source of information for potential customers who have questions about the services offered.  Using Dialogflow, we set up a custom chat-bot.
+
+![Dialogflow](https://www.gstatic.com/devrel-devsite/prod/v0ee3aab4746d30f0d189bec7de9a20f1b6a1e49e000167a7abfdd73e499fffdc/dialogflow/images/lockup.svg?dcb_=0.30339329869970477)
+![Intents](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/DialogflowIntents/Slide1.JPG)
