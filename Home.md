@@ -14,7 +14,7 @@ Nicolas Rohr: @students.fhnw.ch
 
 # **Transgenic Facility**
 
-Transgenic facilities are commonly found in large universities with a focus on basic biological research.  They provide technical expertise and cutting-edge know how which allows scientific researchers to obtain genetically-modified animal models, which in turn are used to further their research aims.  This means these mice may serve as models for human diseases, such as obestity, diabetes, alzheimers, etc. 
+Transgenic facilities are commonly found in large universities with a focus on basic biological research.  They provide technical expertise and cutting-edge know how which allows scientific researchers to obtain genetically-modified animal models, which in turn are used to further their research aims.  This means these mice may serve as models for human diseases, such as obesity, diabetes, alzheimers, etc. 
 
 ![](http://transgenicstransgenicmodelsforhumandisease.yolasite.com/resources/glowingmice.jpg)
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0b/Fatmouse.jpg)
