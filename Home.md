@@ -62,6 +62,11 @@ Employees of these facilities generally fall into the following four roles:
 3. Informs technician if there is any problems with a mouse (abnormalities, sickness, death) (e-mail and animal facility software)
 4. Sends the mice (upon request)
 
+# **Empathy Model**
+
+We created an empathy model for the molecular technician to better understand their needs.
+
+![Empathy_Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Empathy%20Model.JPG)
 
 # **As Is Model**
 
@@ -74,6 +79,10 @@ The model was desigened to reflect the current processes which occur within a tr
 In reviewing the as is model, our priority was to consolidate the database to reduce the redundancies in the current data entry model.  We added a customer form where information could be entered into the database without the user.
 
 ![To Be Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/transgenic_mice-tobe.jpeg)
+
+# **Central Database**
+
+The central database was modeled as follows:
 
 ![Database To Be](https://raw.githubusercontent.com/DigiBP/DigiBP-TICINO/master/src/modelling/database.jpeg)
 
