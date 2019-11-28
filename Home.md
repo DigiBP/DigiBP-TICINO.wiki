@@ -2,7 +2,7 @@
 
 Welcome to the DigiBP-TICINO wiki! This space contains a basic overview and documentation related to the Ticino group project for the FHNW module Digitalisation of Business Processes for AS19.
 
-![](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Blastocyst-YVI%20dipl%20-%20ES-DsRed04_(c3%2Bc4%2Bc5).JPG)
+![Flickr DNA](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Flickr%20DNA.jpg)
 
 Group Members:
 
