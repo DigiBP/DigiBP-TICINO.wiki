@@ -9,9 +9,10 @@ Group Members:
 
 Heide Oller: heide.oller@students.fhnw.ch
 
-Tatjana Uffelmann: @students.fhnw.ch
+Nicolas Rohr: nicolas.rohr@students.fhnw.ch
 
-Nicolas Rohr: @students.fhnw.ch
+Tatjana Uffelmann: tatjana.uffelmann@students.fhnw.ch
+
 
 # **Transgenic Facility**
 
