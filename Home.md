@@ -7,11 +7,11 @@ Image Credit:andriano_cz - stock.adobe.com
 
 Group Members:
 
-Heide Oller: heide.oller@students.fhnw.ch
+:see_no_evil: Heide Oller: heide.oller@students.fhnw.ch
 
-Nicolas Rohr: nicolas.rohr@students.fhnw.ch
+:speak_no_evil: Nicolas Rohr: nicolas.rohr@students.fhnw.ch
 
-Tatjana Uffelmann: tatjana.uffelmann@students.fhnw.ch
+:hear_no_evil: Tatjana Uffelmann: tatjana.uffelmann@students.fhnw.ch
 
 
 # **Transgenic Facility**
