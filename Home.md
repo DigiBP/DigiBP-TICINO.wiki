@@ -3,6 +3,7 @@
 Welcome to the DigiBP-TICINO wiki! This space contains a basic overview and documentation related to the Ticino group project for the FHNW module Digitalisation of Business Processes for AS19.
 
 ![Flickr DNA](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Flickr%20DNA.jpg)
+Credit: Ernesto del Aguila III, National Human Genome Research Institute, NIH vis Flickr
 
 Group Members:
 
@@ -118,3 +119,11 @@ Further automation was applied to the project to define the type of project, the
 ![ProjectTypeBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Project%20Type.JPG)
 
 ![ProjectTypeDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/ProjectTypeDMN.JPG)
+
+## **Biopsy Samples and Notification**
+
+Communication with the customer is primarily prior to the project's initation and following the birth of the animals.  At this time the animal caretaker will take a sample for the customer to use for analysis to determine whether or not the project was successful.  To simplify this process, we have the animal caretaker enter the sample, also known as the biopsy, information into the database.  Our molecular technician previously had to formulate a list and an e-mail to inform the customer, however we intend to have an e-mail automatically generated to inform the customer.  After this, we must wait for a response from the customer.
+
+![AnimalCaretakerBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Animal%20Caretaker.JPG)
+
+![BiopsyNotifcationBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Biopsy%20Notification.JPG)
