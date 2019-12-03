@@ -77,20 +77,44 @@ The model was desigened to reflect the current processes which occur within a tr
 
 # **To Be Model**
 
-In reviewing the as is model, our priority was to consolidate the database to reduce the redundancies in the current data entry model.  We added a customer form where information could be entered into the database without the user.
+In reviewing the as is model, our priority was to consolidate the database to reduce the redundancies in the current data entry model.  The changes implemented will be highlighted in the following sections.
 
 ![To Be Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/transgenic_mice-tobe.jpeg)
 
-# **Central Database**
+## **Customer Registration Form**
 
-The central database was modeled as follows:
+We added a customer form where information could be directly entered into the database without the user.
+
+## **Central Database**
+
+To simplify and centralize the flow of information, we desigened a central database to replace the numerous lists which previously documented the information and progress of the projects.  The central database is presented in the BPMN as:
+
+![DB-BPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/DB.JPG)
+
+The database was modeled as follows:
 
 ![Database To Be](https://raw.githubusercontent.com/DigiBP/DigiBP-TICINO/master/src/modelling/database.jpeg)
 
 
-# **Integration of ChatBot to answer questions**
+## **Integration of ChatBot to answer questions**
 
 Given the overall manual nature of the transgenic process, we asked ourselves where and if we could integrate any machine learning tools to improve workflow or customer satisfaction.  Given that contact with customers currently occurs mainly though a website, face-to-face meetings, telephone conversations and e-mails, one consideration was that the employees may spend considerable time providing basic information to customers.  We believe that a chat bot intigrated into the website might provide an easy and early source of information for potential customers who have questions about the services offered.  Using Dialogflow, we set up a custom chat-bot.
 
 ![Dialogflow](https://www.gstatic.com/devrel-devsite/prod/v0ee3aab4746d30f0d189bec7de9a20f1b6a1e49e000167a7abfdd73e499fffdc/dialogflow/images/lockup.svg?dcb_=0.30339329869970477)
 ![Intents](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/DialogflowIntents/Slide1.JPG)
+
+## **Feasability of project**
+
+Autoation of the feasability of the submitted projects is implemented using a decision model and notation (DMN) table based on a combination of factors, including the type of project, target background and whether the customer is considered an internal or external user.  The DMN gives three possible results which are modelled in the BPMN such that simple and obviously feasable projects immediately proceed along the pipeline, while projects that are clearly not feasable will trigger an e-mail to the customer informing them of this decision before ending the project.  Given the complex nature of this technique, we have left open that there may be projects which might be feasable, however would need to be discussed with the unit leader before they can proceed.  The hope is that simple projects and projects which are outside the technical capacity of the unit can be automated, saving the unit leader time and effort.
+
+![FeasabilityDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/FeasabilityDMN.JPG)
+
+![FeasablityinBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Feasability%20Full.JPG)
+
+## **Defining Project Type**
+
+Further automation was applied to the project to define the type of project, thereby directing it to the employee responsible for that type of project.  This is possbile as we have a specialist, the cryopreservation technician, who is responsible for one well defined subset of projects: embryo cryopreservation and sperm cryopreservation.
+
+![ProjectTypeBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Project%20Type.JPG)
+
+![ProjectTypeDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/ProjectTypeDMN.JPG)
