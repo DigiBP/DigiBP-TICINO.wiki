@@ -127,3 +127,7 @@ Communication with the customer is primarily prior to the project's initation an
 ![AnimalCaretakerBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Animal%20Caretaker.JPG)
 
 ![BiopsyNotifcationBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Biopsy%20Notification.JPG)
+
+## Integromat Order of Reagents
+
+![Integromat-Reagent](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-ReagentOrder.JPG)
