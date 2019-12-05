@@ -66,7 +66,7 @@ Employees of these facilities generally fall into the following four roles:
 
 # **Empathy Model**
 
-We created an empathy model for the molecular technician to better understand their needs.
+We created an empathy model for the molecular technician to better understand their needs.  We identified the frustration with the various excel sheets, causing redundancies in the employee's work.  In addition, we see that communication with the customer, unit head and animal technician are frequent and could perhaps be improved.  Finally, we identified that customers often contact the unit with general questions, another situation which might be addressed with automation.
 
 ![Empathy_Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Empathy%20Model.JPG)
 
