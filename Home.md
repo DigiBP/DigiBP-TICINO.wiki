@@ -131,3 +131,10 @@ Communication with the customer is primarily prior to the project's initation an
 ## Integromat Order of Reagents
 
 ![Integromat-Reagent](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-ReagentOrder.JPG)
+
+## Website Order Form with integrated Chatbot
+
+To allow customers easy registration of their projects, we created an order form using Herokuapp.  For questions the customer might have, a chatbot was integrated.
+
+![Herokuapp Order](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Customer_Website.JPG)
+
