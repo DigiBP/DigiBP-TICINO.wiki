@@ -1,5 +1,5 @@
 # Start the Process
-Because the process is started as soon as a customer orders a mouse, [an order form](https://digibp-ticino.herokuapp.com) is offered on the platform. Should any questions arise during the filling out of the form, a chat bot is offered to answer frequently asked questions. After the form has been submitted, the process starts and automatically decides, whether the ordered request is feasible, whether it needs some clarification or whether it is not possible.
+Because the process is started as soon as a customer orders a mouse, [an order form](https://digibp-ticino.herokuapp.com/index.html) is offered on the platform. Should any questions arise during the filling out of the form, a chat bot is offered to answer frequently asked questions. After the form has been submitted, the process starts and automatically decides, whether the ordered request is feasible, whether it needs some clarification or whether it is not possible.
 
 # "Need-to-be-reviewed" Requests
 If the request needs some clarification, a mail is sent to the customer to set up an appointment with the unit leader. After the meeting the Camunda platform sends a mail to the unit leader which contains a link to a web-page where the project feasibility can be definitively set.
