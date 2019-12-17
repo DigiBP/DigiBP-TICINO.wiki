@@ -8,3 +8,12 @@ Following Tools and Software have been used for the digitalisation of the proces
 * [Heroku: Cloud Application Platform](https://www.heroku.com)
 * [MySQL](https://www.mysql.com)
 * [Mailtrap - Safe Email Testing](https://mailtrap.io)
+* [Dialogflow](https://dialogflow.com/)
+
+# Programming Languages
+
+* Java 13.0.0
+* HTML 5
+* CSS 3
+* Bootstrap 4
+* jQuery 3.4
