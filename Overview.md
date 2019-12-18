@@ -131,7 +131,9 @@ The order of reagents and the user task of ordering mice was set up using Integr
 
 ## Integromat Registration of Cryopreservation Samples
 
-During the cryopreservation process, samples are created, which in turn are stored in liquid nitrogen tanks.  The organization and registration of these samples was not optimal, as samples needed to be manually added and removed. Due to the extreme temperature of the liquid nitrogen tank (-210°C) and the sensitive nature of the samples which would thaw if removed for more than a few seconds, we decided to improve this.  We envisioned a system wherein the samples are stored in barcoded tubes, which can be scanned into and out of the tank.  Integromat was used to read the barcode into the database.
+During the cryopreservation process, samples are created, which in turn are stored in liquid nitrogen tanks.  The organization and registration of these samples was not optimal, as samples needed to be manually added and removed. Due to the extreme temperature of the liquid nitrogen tank (-210°C) and the sensitive nature of the samples which would thaw if removed for more than a few seconds, we decided to improve this.  We envisioned a system wherein the samples are stored in barcoded tubes, which can be scanned into and out of the tank.  
+
+Integromat was used to read the barcode into the database. However, this function does not work on the current infrastructure because our MySQL-as-a-Service provider, JawsDB, does not allow more than 10 concurrent connections. Integromat is unable to update the record in the MySQL Database because it does not get enough connections to do this endeavour.
 
 Example of Sample Tube:
 
