@@ -82,10 +82,6 @@ In reviewing the as is model, our priority was to consolidate the database to re
 
 ![To Be Model](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/transgenic_mice-tobe.jpeg)
 
-## **Customer Registration Form**
-
-We added a customer form where information could be directly entered into the database without the user.
-
 ## **Central Database**
 
 To simplify and centralize the flow of information, we desigened a central database to replace the numerous lists which previously documented the information and progress of the projects.  The central database is presented in the BPMN as:
@@ -130,11 +126,13 @@ Communication with the customer is primarily prior to the project's initation an
 
 ## Integromat Order of Reagents
 
+The automatic order of reagents was set up using Integromat.  It is a simple
+
 ![Integromat-Reagent](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-ReagentOrder.JPG)
 
-## Website Order Form with integrated Chatbot
+## Customer Registration Form with integrated Chatbot
 
-To allow customers easy registration of their projects, we created an order form using Herokuapp.  For questions the customer might have, a chatbot was integrated.
+To allow customers easy registration of their projects, we created an order form.  For questions the customer might have, a chatbot was integrated.  Please see the [User Manual](https://github.com/DigiBP/DigiBP-TICINO/wiki/User-Manual) for further information.
 
 ![Herokuapp Order](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Customer_Website.JPG)
 
