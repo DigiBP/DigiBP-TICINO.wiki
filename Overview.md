@@ -92,6 +92,11 @@ The database was modeled as follows:
 
 ![Database To Be](https://raw.githubusercontent.com/DigiBP/DigiBP-TICINO/master/src/modelling/database.jpeg)
 
+## Customer Registration Form with integrated Chatbot
+
+To allow customers easy registration of their projects, we created an order form.  For questions the customer might have, a chatbot was integrated.  Please see the [User Manual](https://github.com/DigiBP/DigiBP-TICINO/wiki/User-Manual) for further information.
+
+![Herokuapp Order](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Customer_Website.JPG)
 
 ## **Integration of ChatBot to answer questions**
 
@@ -124,15 +129,17 @@ Communication with the customer is primarily prior to the project's initation an
 
 ![BiopsyNotifcationBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Biopsy%20Notification.JPG)
 
-## Integromat Order of Reagents
+## Integromat Order of Reagents and Mice
 
-The automatic order of reagents was set up using Integromat.  It is a simple
+The order of reagents and the user task of ordering mice was set up using Integromat.  It is a simple webhook which connects to an e-mail response. 
 
 ![Integromat-Reagent](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-ReagentOrder.JPG)
 
-## Customer Registration Form with integrated Chatbot
+![Code](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Email-Setup.JPG)![MouseOrder](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Email-Setup-Mouse-Order.JPG)
 
-To allow customers easy registration of their projects, we created an order form.  For questions the customer might have, a chatbot was integrated.  Please see the [User Manual](https://github.com/DigiBP/DigiBP-TICINO/wiki/User-Manual) for further information.
+## Integromat Registration of Cryopreservation Samples
 
-![Herokuapp Order](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Customer_Website.JPG)
+During the cryopreservation process, samples are created, which in turn are stored in liquid nitrogen tanks.  The organization and registration of these samples was not optimal, as samples needed to be manually added and removed. Due to the extreme temperature of the liquid nitrogen tank (-210°C) and the sensitive nature of the samples which would thaw if removed for more than a few seconds, we decided to improve this.  We envisioned a system wherein the samples are stored in barcoded tubes, which can be scanned into and out of the tank.  Integromat was used to read the barcode into the database.
 
+![Barcodes](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Barcodes.jpg)
+![BarcodeCode](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Barcode-Codes.JPG)
