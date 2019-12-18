@@ -23,6 +23,9 @@ Following Tools and Software have been used for the digitalisation of the proces
 
 As to not have to constantly log in to the workflow engine, an HTML form has been created for all user tasks. The forms are submitted to the web platform who in turn accesses the workflow engine via the Camunda Java API. Some of the requests are made via the Camunda REST API (most notably the getting of the project data on each form).
 
+# Infrastructure
+![](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/infrastructure.jpg)
+
 # Troubleshooting
 
 Should the app stop working, please check the log files on heroku. Common problems consist of the database taking up too much storage space or too many concurrent connections on the database. The app uses an add-on called JawsDB on the free plan. This mean that the storage capacity is limited to 5 MB and the connection pool to 10.
