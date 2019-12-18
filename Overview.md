@@ -86,7 +86,7 @@ In reviewing the as is model, our priority was to consolidate the database to re
 
 To simplify and centralize the flow of information, we desigened a central database to replace the numerous lists which previously documented the information and progress of the projects.  The central database is presented in the BPMN as:
 
-![DB-BPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/DB.JPG)
+![DB-BPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/DB.JPG)
 
 The database was modeled as follows:
 
@@ -96,7 +96,7 @@ The database was modeled as follows:
 
 To allow customers easy registration of their projects, we created an order form.  For questions the customer might have, a chatbot was integrated.  Please see the [User Manual](https://github.com/DigiBP/DigiBP-TICINO/wiki/User-Manual) for further information.
 
-![Herokuapp Order](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Customer_Website.JPG)
+![Herokuapp Order](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Customer_Website.JPG)
 
 ## **Integration of ChatBot to answer questions**
 
@@ -109,37 +109,86 @@ Given the overall manual nature of the transgenic process, we asked ourselves wh
 
 Autoation of the feasability of the submitted projects is implemented using a decision model and notation (DMN) table based on a combination of factors, including the type of project, target background and whether the customer is considered an internal or external user.  The DMN gives three possible results which are modelled in the BPMN such that simple and obviously feasable projects immediately proceed along the pipeline, while projects that are clearly not feasable will trigger an e-mail to the customer informing them of this decision before ending the project.  Given the complex nature of this technique, we have left open that there may be projects which might be feasable, however would need to be discussed with the unit leader before they can proceed.  The hope is that simple projects and projects which are outside the technical capacity of the unit can be automated, saving the unit leader time and effort.
 
-![FeasabilityDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/FeasabilityDMN.JPG)
+![FeasabilityDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/FeasabilityDMN.JPG)
 
-![FeasablityinBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Feasability%20Full.JPG)
+![FeasablityinBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Feasability%20Full.JPG)
 
 ## **Defining Project Type**
 
 Further automation was applied to the project to define the type of project, thereby directing it to the employee responsible for that type of project.  This is possbile as we have a specialist, the cryopreservation technician, who is responsible for one well defined subset of projects: embryo cryopreservation and sperm cryopreservation.
 
-![ProjectTypeBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Project%20Type.JPG)
+![ProjectTypeBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Project%20Type.JPG)
 
-![ProjectTypeDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/ProjectTypeDMN.JPG)
+![ProjectTypeDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/ProjectTypeDMN.JPG)
 
 ## **Biopsy Samples and Notification**
 
 Communication with the customer is primarily prior to the project's initation and following the birth of the animals.  At this time the animal caretaker will take a sample for the customer to use for analysis to determine whether or not the project was successful.  To simplify this process, we have the animal caretaker enter the sample, also known as the biopsy, information into the database.  Our molecular technician previously had to formulate a list and an e-mail to inform the customer, however we intend to have an e-mail automatically generated to inform the customer.  After this, we must wait for a response from the customer.
 
-![AnimalCaretakerBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Animal%20Caretaker.JPG)
+![AnimalCaretakerBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Animal%20Caretaker.JPG)
 
-![BiopsyNotifcationBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Biopsy%20Notification.JPG)
+![BiopsyNotifcationBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Biopsy%20Notification.JPG)
 
 ## Integromat Order of Reagents and Mice
 
 The order of reagents and the user task of ordering mice was set up using Integromat.  It is a simple webhook which connects to an e-mail response. 
 
-![Integromat-Reagent](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-ReagentOrder.JPG)
+![Integromat-Reagent](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Integromat-ReagentOrder.JPG)
 
-![Code](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Email-Setup.JPG)![MouseOrder](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Email-Setup-Mouse-Order.JPG)
+![Code](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Integromat-Email-Setup.JPG) ![MouseOrder](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Integromat-Email-Setup-Mouse-Order.JPG)
 
 ## Integromat Registration of Cryopreservation Samples
 
 During the cryopreservation process, samples are created, which in turn are stored in liquid nitrogen tanks.  The organization and registration of these samples was not optimal, as samples needed to be manually added and removed. Due to the extreme temperature of the liquid nitrogen tank (-210°C) and the sensitive nature of the samples which would thaw if removed for more than a few seconds, we decided to improve this.  We envisioned a system wherein the samples are stored in barcoded tubes, which can be scanned into and out of the tank.  Integromat was used to read the barcode into the database.
 
-![Barcodes](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Barcodes.jpg)
-![BarcodeCode](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Atefacts/Integromat-Barcode-Codes.JPG)
+![Barcodes](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Integromat-Barcodes.jpg)
+![BarcodeCode](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Integromat-Barcode-Codes.JPG)
+
+## User Tasks
+
+As broadly described in [Developer Documentation](https://github.com/DigiBP/DigiBP-TICINO/wiki/Developer-Documentation), to following HTML forms collect the information from the different tasks following the project initiation.
+
+1. Order Mice
+
+![OrderMice](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/OrderMicePrompt.JPG)
+
+2. Injection Date and Information
+
+![InjectionDate](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/InjectionDataPrompt.JPG)
+
+3. Are there any births?
+
+![Births](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/BirthsPrompt.JPG)
+
+4. Enter Information from Births:
+
+![BirthsInfo](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/BirthDataPrompt.JPG)
+
+5. Information on Samples:
+
+![Biopsies](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/BirthDataPrompt.JPG)
+
+6. E-Mail is sent to customer requesting confirmation that there is a positive sample:
+
+![SamplesMail](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/SamplesEmail.JPG)
+
+7. Confirmation of the Sample:
+
+![ConfirmSamples](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/ConfirmSamplesPrompt.JPG)
+
+8. In case the feasability is not accepted, the Unit Leader will confirm the project:
+
+![Feasability](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/ProjectFeasabilityPrompt.JPG)
+
+9. In case the feasability is not accepted, an e-mail is sent to the customer asking for a meeting:
+
+![MeetingRequest](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/MeetingRequestMail.JPG)
+
+10. In the case of a Cryopreservation project, samples are entered as follows:
+
+![Cryo](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/CryoEnterPrompt.JPG)
+
+11. Thereafter there is a prompt to ensure the series has been validated:
+
+![Validation](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/ConfirmValidationPrompt.JPG)
+
