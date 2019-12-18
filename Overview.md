@@ -113,14 +113,6 @@ Autoation of the feasability of the submitted projects is implemented using a de
 
 ![FeasablityinBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Feasability%20Full.JPG)
 
-## **Defining Project Type**
-
-Further automation was applied to the project to define the type of project, thereby directing it to the employee responsible for that type of project.  This is possbile as we have a specialist, the cryopreservation technician, who is responsible for one well defined subset of projects: embryo cryopreservation and sperm cryopreservation.
-
-![ProjectTypeBPMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/Project%20Type.JPG)
-
-![ProjectTypeDMN](https://github.com/DigiBP/DigiBP-TICINO/blob/master/src/modelling/Artefacts/ProjectTypeDMN.JPG)
-
 ## **Biopsy Samples and Notification**
 
 Communication with the customer is primarily prior to the project's initation and following the birth of the animals.  At this time the animal caretaker will take a sample for the customer to use for analysis to determine whether or not the project was successful.  To simplify this process, we have the animal caretaker enter the sample, also known as the biopsy, information into the database.  Our molecular technician previously had to formulate a list and an e-mail to inform the customer, however we intend to have an e-mail automatically generated to inform the customer.  After this, we must wait for a response from the customer.
