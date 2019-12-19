@@ -33,7 +33,7 @@ In addition to the above mentioned services, another core offering of a transgen
 
 Employees of these facilities generally fall into the following four roles:
 
-**Unit leader** - Responsible for decisions concerning the future of the unit and ultimately the communication with the researchers, particularly during project planning (at the beginning).
+**Unit Leader** - Responsible for decisions concerning the future of the unit and ultimately the communication with the researchers, particularly during project planning (at the beginning).
 1. Managing the registration system
 2. Planning the series (which project is done when)
  * Ordering the mice required for the project in a timely manner
